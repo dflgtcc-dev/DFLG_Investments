@@ -59,7 +59,8 @@ body {
 
 .stat-card {
     border: none;
-    border-radius: 1rem;
+    --bs-card-border-width: 0px;
+    --bs-card-border-radius: 1rem;
 }
 
 /* Modo escuro (RNF 07): o Bootstrap aplica data-bs-theme="dark" no <html> */
@@ -314,7 +315,6 @@ a.dash-mes-botao:hover {
 :root,
 [data-bs-theme="light"] {
     --tinta: #000000;
-    --tinta-hover: #262626;
     --tinta-texto: #ffffff;
     --linha: rgba(17, 20, 18, 0.16);
     --linha-forte: rgba(17, 20, 18, 0.34);
@@ -326,11 +326,8 @@ a.dash-mes-botao:hover {
     --verde-solido-hover: #086a35;
     --verde-solido-texto: #ffffff;
     --perigo: #94504f;
-    --perigo-suave: rgba(148, 80, 79, 0.09);
-    --perigo-linha: rgba(148, 80, 79, 0.4);
     --perigo-solido: #8c4645;
     --perigo-solido-hover: #763a39;
-    --perigo-vivo: #c9363b;
     --verde-borda: rgba(6, 122, 58, 0.75);
     --verde-hover-fundo: rgba(10, 143, 67, 0.2);
     --verde-hover-fundo-forte: rgba(10, 143, 67, 0.3);
@@ -341,7 +338,6 @@ a.dash-mes-botao:hover {
     --neutro-bg: #000000;
     --neutro-borda: #000000;
     --neutro-texto: #ffffff;
-    --aviso-vivo: #b7791f;
     --aviso: #8a6410;
     --aviso-suave: rgba(138, 100, 16, 0.1);
 }
@@ -355,7 +351,6 @@ a.dash-mes-botao:hover {
     --bs-tertiary-bg-rgb: 10, 11, 11;
     --bs-border-color: rgba(255, 255, 255, 0.12);
     --tinta: #f1f4f2;
-    --tinta-hover: #ffffff;
     --tinta-texto: #000000;
     --linha: rgba(255, 255, 255, 0.16);
     --linha-forte: rgba(255, 255, 255, 0.36);
@@ -367,11 +362,8 @@ a.dash-mes-botao:hover {
     --verde-solido-hover: #2bd67c;
     --verde-solido-texto: #04140a;
     --perigo: #d69a99;
-    --perigo-suave: rgba(214, 154, 153, 0.1);
-    --perigo-linha: rgba(214, 154, 153, 0.4);
     --perigo-solido: #a85a59;
     --perigo-solido-hover: #bb6b6a;
-    --perigo-vivo: #e5484d;
     --verde-borda: rgba(61, 220, 132, 0.75);
     --verde-hover-fundo: rgba(8, 240, 104, 0.2);
     --verde-hover-fundo-forte: rgba(8, 240, 104, 0.3);
@@ -382,7 +374,6 @@ a.dash-mes-botao:hover {
     --neutro-bg: #000000;
     --neutro-borda: rgba(255, 255, 255, 0.75);
     --neutro-texto: #ffffff;
-    --aviso-vivo: #e2b95e;
     --aviso: #e2b95e;
     --aviso-suave: rgba(226, 185, 94, 0.12);
 }
@@ -411,22 +402,6 @@ a.dash-mes-botao:hover {
 
 /* ----- principal (Salvar, Cadastrar, Novo): verde sólido ----- */
 .btn-primary {
-    --bs-btn-color: var(--verde-solido-texto);
-    --bs-btn-bg: var(--verde-solido);
-    --bs-btn-border-color: var(--verde-solido);
-    --bs-btn-hover-color: var(--verde-solido-texto);
-    --bs-btn-hover-bg: var(--verde-solido-hover);
-    --bs-btn-hover-border-color: var(--verde-solido-hover);
-    --bs-btn-active-color: var(--verde-solido-texto);
-    --bs-btn-active-bg: var(--verde-solido-hover);
-    --bs-btn-active-border-color: var(--verde-solido-hover);
-    --bs-btn-disabled-color: var(--verde-solido-texto);
-    --bs-btn-disabled-bg: var(--verde-solido);
-    --bs-btn-disabled-border-color: var(--verde-solido);
-}
-
-/* ----- confirmar (sucesso): verde sólido ----- */
-.btn-success {
     --bs-btn-color: var(--verde-solido-texto);
     --bs-btn-bg: var(--verde-solido);
     --bs-btn-border-color: var(--verde-solido);
@@ -540,7 +515,8 @@ a.dash-mes-botao:hover {
 
 .dash-card {
     border: none;
-    border-radius: 1.25rem;
+    --bs-card-border-width: 0px;
+    --bs-card-border-radius: 1.25rem;
 }
 
 .dash-card .card-title {
@@ -933,6 +909,9 @@ a.dash-mes-botao:hover {
 /* cartões e tabelas: borda fina no lugar de sombra, cabeçalho discreto */
 .card {
     --bs-card-border-color: var(--linha);
+}
+
+.card:not(.dash-card):not(.stat-card) {
     --bs-card-border-radius: 0.9rem;
 }
 
